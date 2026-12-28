@@ -2,10 +2,7 @@ name: Test Suite
 
 on:
   push:
-    branches:
-      - main
-      - '*.x'
-  pull_request:
+    branches: ["**"]
 
 permissions: {}
 
@@ -24,7 +21,7 @@ jobs:
     strategy:
       matrix:
         php: [8.3, 8.4, 8.5]
-        laravel: [12.*, 13.*]
+        laravel: [13.*]
         stability: [prefer-lowest, prefer-stable]
         os: [ubuntu-latest]
 
